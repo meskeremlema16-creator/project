@@ -699,7 +699,7 @@ html.motion-enabled .stats div:hover {
     aspect-ratio: 1;
     place-items: center;
     border-radius: 50%;
-    background: conic-gradient(var(--color-accent) 50%, rgba(255, 255, 255, .1) 0);
+    background: conic-gradient(var(--color-accent) *1%, rgba(255, 255, 255, .1) 0);
 }
 
 .skill-ring::before {
