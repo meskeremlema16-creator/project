@@ -663,6 +663,7 @@ html.motion-enabled .stats div:hover {
     height: 100%;
     border-radius: inherit;
     background: var(--color-accent);
+    width: calc(var(--w) *1%) !important;
 }
 
 .skill-level {
